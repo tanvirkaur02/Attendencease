@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AttendEase | Attendance Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>✦ AttendEase</h2>
+    <p class="small-text">STUDENT PORTAL</p>
+
+    <a href="#dashboard" class="active">▦ Dashboard</a>
+
+<a href="#add">＋ Add Attendance</a>
+
+<a href="#records">▤ Attendance Records</a>
+
+    <div class="sidebar-bottom">
+        <p>Smart Attendance</p>
+        <small>Stay on track, every day.</small>
+    </div>
+</div>
+
+<div class="main">
+
+    <header>
+        <div>
+            <p class="welcome">WELCOME BACK!</p>
+            <h1>Attendance Dashboard</h1>
+            <p class="subtitle">Manage and track your attendance easily.</p>
+        </div>
+        <div class="profile">👤 Student</div>
+    </header>
+
+    <section class="cards" id="dashboard">
+        <div class="card purple">
+            <p>Total Classes</p>
+            <h2 id="total">0</h2>
+            <span>Classes recorded</span>
+        </div>
+
+        <div class="card green">
+            <p>Present</p>
+            <h2 id="present">0</h2>
+            <span>Classes attended</span>
+        </div>
+
+        <div class="card red">
+            <p>Absent</p>
+            <h2 id="absent">0</h2>
+            <span>Classes missed</span>
+        </div>
+
+        <div class="card teal">
+            <p>Attendance</p>
+            <h2 id="percentage">0%</h2>
+            <span>Overall percentage</span>
+        </div>
+    </section>
+
+    <section class="content">
+
+        <div class="form-box" id="add">
+            <h2>Add Attendance</h2>
+            <p class="subtitle">Enter your class details below.</p>
+
+            <label>Student Name</label>
+            <input type="text" id="name" placeholder="Enter your name">
+
+            <label>Subject Name</label>
+            <input type="text" id="subject" placeholder="e.g. Operating System">
+
+            <label>Class Date</label>
+            <input type="date" id="date">
+
+            <label>Attendance Status</label>
+            <select id="status">
+                <option value="Present">Present</option>
+                <option value="Absent">Absent</option>
+            </select>
+
+            <button onclick="addAttendance()">＋ Add Record</button>
+        </div>
+
+        <div class="records-box" id="records">
+            <div class="record-heading">
+                <div>
+                    <h2>Attendance Records</h2>
+                    <p class="subtitle">Your recent class history.</p>
+                </div>
+                <span class="live">● LIVE</span>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Student</th>
+                            <th>Subject</th>
+                            <th>Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="recordList">
+                        <tr>
+                            <td colspan="4" class="empty">
+                                No attendance records yet.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </section>
+
+    <footer>
+        AttendEase © 2026 | Smart Attendance Management System
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
